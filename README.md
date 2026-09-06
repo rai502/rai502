@@ -2,7 +2,7 @@
 
 ### Data Analyst | E-commerce & Business Intelligence
 
-Entry-level Data Analyst with hands-on experience in **SQL, Power BI, PostgreSQL, Python (data cleaning), and Excel**, focused on transforming data into actionable business insights.
+Entry-level Data Analyst with hands-on experience in **SQL, Power BI, PostgreSQL and Excel**, focused on transforming data into actionable business insights.
 
 I build end-to-end analytics solutions covering **data cleaning, transformation, exploratory analysis, KPI reporting, business analysis, and dashboard development**.
 
@@ -12,7 +12,6 @@ I build end-to-end analytics solutions covering **data cleaning, transformation,
 
 **Languages & Databases**
 - SQL
-- Python (data cleaning)
 - PostgreSQL
 
 **Business Intelligence & Analytics**
@@ -27,7 +26,6 @@ I build end-to-end analytics solutions covering **data cleaning, transformation,
 
 **Tools**
 - Git & GitHub
-- VS Code
 - DBeaver
 
 ---
@@ -88,7 +86,8 @@ CGPA: **7.20 / 10**
 
 - English — Professional
 - Hindi — Native
-- Japanese — Intermediate
+- Marathi
+- Japanese — Basic Conversational
 
 ---
 
